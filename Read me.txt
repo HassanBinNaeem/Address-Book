@@ -1,0 +1,10 @@
+You have to add your own credentials in 
+.env file
+in Mailing
+
+and also in config/services.php
+of stripe and google oauth
+
+
+Also the bootstrap folder is removed due to credential cache 
+so generate that again before running the project
